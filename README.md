@@ -1,160 +1,89 @@
-<div align="center">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-static.webp">
+  <img src="assets/hero.webp" width="1200" height="630" alt="Alex Vicente López · Junior Full-Stack Developer · Applied AI">
+</picture>
 
-<a href="https://www.aleviclop.dev/">
-  <img src="assets/banner.png" alt="Alex Vicente López · Desarrollador web full-stack" width="100%" />
-</a>
+[Portfolio](https://www.aleviclop.dev/en) · [Resume](https://www.aleviclop.dev/cv/CV_Alex_Vicente_Lopez_EN.pdf) · [LinkedIn](https://www.linkedin.com/in/aleviclop) · [Email](mailto:alexviclop@gmail.com)
 
-<br />
+Valencia area, Spain (CET) · Looking for remote roles · Hybrid possible in Valencia city
 
-<a href="https://www.aleviclop.dev/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=F2C46D&center=true&vCenter=true&width=640&lines=Desarrollador+web+full-stack+junior;React+%C2%B7+Next.js+%C2%B7+Laravel;De+la+interfaz+a+la+base+de+datos;Programo+de+d%C3%ADa%2C+fotograf%C3%ADo+de+noche" alt="Desarrollador web full-stack junior · React · Next.js · Laravel" />
-</a>
+<sub><a href="tools/hero">Generated from my photo with background segmentation and face landmarks, built with Codex.</a></sub>
 
-<br /><br />
+## About me
 
-<a href="https://www.aleviclop.dev/"><img src="https://img.shields.io/badge/Portfolio-aleviclop.dev-F2C46D?style=for-the-badge&labelColor=0B0B0C" alt="Portfolio" /></a>
-<a href="https://www.aleviclop.dev/cv/CV_Alex_Vicente_Lopez.pdf?v=2026-09"><img src="https://img.shields.io/badge/CV-PDF-F2C46D?style=for-the-badge&labelColor=0B0B0C" alt="CV en PDF" /></a>
-<a href="https://www.linkedin.com/in/aleviclop"><img src="https://img.shields.io/badge/LinkedIn-aleviclop-0A66C2?style=for-the-badge&labelColor=0B0B0C" alt="LinkedIn" /></a>
-<a href="mailto:alexviclop@gmail.com"><img src="https://img.shields.io/badge/Escr%C3%ADbeme-email-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0B0B0C" alt="Email" /></a>
+I'm a junior full-stack developer who integrates AI into products: local language models, OCR and computer vision. I build with React, Next.js and PHP/Laravel, work with AI agents and review their changes through diffs and tests.
 
-<br />
-
-<img src="https://img.shields.io/badge/%F0%9F%93%8D_Valencia-Espa%C3%B1a-555?style=flat-square&labelColor=0B0B0C" alt="Valencia, España" />
-<img src="https://img.shields.io/badge/%E2%9C%85_Disponible-presencial_%C2%B7_h%C3%ADbrido_%C2%B7_remoto-2EA043?style=flat-square&labelColor=0B0B0C" alt="Disponible: presencial, híbrido o remoto" />
-
-</div>
-
-<br />
-
-## 👋 Hola, soy Alex
-
-Me gusta construir aplicaciones **de principio a fin**: diseñar la interfaz, conectarla con una API y modelar los datos que necesita. En mis prácticas trabajé en una **intranet** y en una **aplicación de escritorio**; en mis proyectos personales mezclo desarrollo, diseño de interfaces y fotografía.
-
-```js
-const alex = {
-  rol:        "Full-stack developer (junior)",
-  frontend:   ["React", "Next.js", "TypeScript", "Tailwind CSS", "GSAP"],
-  backend:    ["PHP", "Laravel", "APIs REST", "MySQL"],
-  ahoraMismo: "Buscando mi primer equipo de producto 🚀",
-  fueraDelCódigo: "📷 raw.vives — fotografía urbana y de viaje",
-};
-```
-
-<br />
-
-## 🚀 Proyectos destacados
+## AI in my projects
 
 <table>
   <tr>
-    <td width="33%" valign="top">
-      <h3 align="center">📸<br />LumaFlow Studio</h3>
-      <p align="center"><sub><b>GESTIÓN PARA ESTUDIOS DE FOTO Y VÍDEO</b></sub></p>
-      <p>PWA que reúne clientes, sesiones, presupuestos, facturas y galerías privadas. Acceso a datos por usuario y un <b>asistente con IA local</b> bajo demanda.</p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-        <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
-        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-        <img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white" alt="PWA" />
-      </p>
-      <p align="center">
-        <a href="https://lumaflow.aleviclop.dev/demo"><b>▶ Probar la demo</b></a><br />
-        <sub><a href="https://www.aleviclop.dev/proyectos/lumaflow-studio">Caso de estudio</a> · <a href="https://github.com/AVL05/lumaflow-studio">Código</a></sub>
-      </p>
+    <td width="50%" valign="top">
+      <a href="https://github.com/AVL05/RaceFinder"><img src="assets/racefinder.webp" width="400" alt="RaceFinder search results for a race bib"></a>
+      <h3><a href="https://github.com/AVL05/RaceFinder">RaceFinder</a></h3>
+      <p>Find your photos from a race by bib number or face.</p>
+      <p><strong>AI:</strong> Bib OCR with RapidOCR and ONNX Runtime, plus face similarity with YuNet and SFace.</p>
+      <p><strong>Safeguard:</strong> Opt-in consent for face matching and manual review of OCR results.</p>
     </td>
-    <td width="33%" valign="top">
-      <h3 align="center">🍽️<br />Distrito Gourmet</h3>
-      <p align="center"><sub><b>PROYECTO DE FIN DE CICLO</b></sub></p>
-      <p>Carta, carrito y reservas para el cliente, conectados con los paneles que usa el personal para gestionar el restaurante. <b>Permisos según el rol</b> de cada usuario.</p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-        <img src="https://img.shields.io/badge/Tailwind-0B1120?style=flat-square&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS" />
-        <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
-        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-      </p>
-      <p align="center">
-        <a href="https://distrito-gourmet.aleviclop.dev/"><b>▶ Ver la aplicación</b></a><br />
-        <sub><a href="https://www.aleviclop.dev/proyectos/distrito-gourmet">Caso de estudio</a> · <a href="https://github.com/AVL05/distrito-gourmet">Código</a></sub>
-      </p>
+    <td width="50%" valign="top">
+      <a href="https://lumaflow.aleviclop.dev/demo"><img src="assets/lumaflow.webp" width="400" alt="LumaFlow Studio demo dashboard"></a>
+      <h3><a href="https://github.com/AVL05/lumaflow-studio">LumaFlow Studio</a> · <a href="https://lumaflow.aleviclop.dev/demo">Demo</a></h3>
+      <p>A CRM for photo and video studios.</p>
+      <p><strong>AI:</strong> An in-browser WebLLM model drafts session plans and recommends gear.</p>
+      <p><strong>Safeguard:</strong> Session planning and gear recommendation prompts are processed on-device.</p>
     </td>
-    <td width="33%" valign="top">
-      <h3 align="center">🎞️<br />raw.vives</h3>
-      <p align="center"><sub><b>ARCHIVO FOTOGRÁFICO BILINGÜE</b></sub></p>
-      <p>Mis fotografías con series, filtros y fichas en español e inglés. Generación estática, <b>navegación por teclado</b> y SEO localizado.</p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-        <img src="https://img.shields.io/badge/Tailwind-0B1120?style=flat-square&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS" />
-      </p>
-      <p align="center">
-        <a href="https://rawvives.aleviclop.dev/es/archive"><b>▶ Explorar el archivo</b></a><br />
-        <sub><a href="https://www.aleviclop.dev/proyectos/raw-vives">Caso de estudio</a> · <a href="https://github.com/AVL05/alexgallery">Código</a></sub>
-      </p>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://echo-the-awakening.pages.dev/"><img src="assets/echo.webp" width="400" alt="ECHO demo opening screen"></a>
+      <h3><a href="https://github.com/AVL05/echo-the-awakening">ECHO</a> · <a href="https://echo-the-awakening.pages.dev/">Demo</a></h3>
+      <p>A 3D sci-fi escape room that runs in the browser.</p>
+      <p><strong>AI:</strong> An optional on-device language model interprets terminal requests.</p>
+      <p><strong>Safeguard:</strong> The game validates proposed actions and asks for confirmation before changing game state.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://the-art-of-direction.netlify.app/"><img src="assets/director.webp" width="400" alt="Premium Frontend Director showcase"></a>
+      <h3><a href="https://github.com/AVL05/premium-frontend-director">Premium Frontend Director</a> · <a href="https://the-art-of-direction.netlify.app/">Demo</a></h3>
+      <p>An open-source skill for Codex and Claude Code.</p>
+      <p><strong>AI:</strong> Guides coding agents through frontend art direction and implementation.</p>
+      <p><strong>Safeguard:</strong> Quality gates require checks in a real browser.</p>
     </td>
   </tr>
 </table>
 
-<p align="center">
-  <sub>Más proyectos y las decisiones detrás de cada uno en <a href="https://www.aleviclop.dev/#projects"><b>aleviclop.dev</b></a></sub>
-</p>
+## How I build with AI
 
-<br />
+```mermaid
+flowchart TD
+    Rules["Rules in AGENTS.md"] --> Implement["One agent implements"]
+    Implement --> Audit["Another agent audits"]
+    Audit --> Verify["Review diffs and run tests"]
+    Verify -->|Checks fail| Implement
+```
 
-## 🛠️ Stack
+Tools: Codex, Claude Code, OpenCode and Gemini CLI.
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,php,laravel,mysql&perline=8" alt="React, Next.js, TypeScript, JavaScript, Tailwind CSS, PHP, Laravel, MySQL" />
-    <br />
-    <img src="https://skillicons.dev/icons?i=git,github,docker,githubactions,vercel,cloudflare,aws,electron&perline=8" alt="Git, GitHub, Docker, GitHub Actions, Vercel, Cloudflare, AWS, Electron" />
-  </a>
-</p>
+## Tech stack
 
-| | |
-|---|---|
-| 🎨 **Frontend** | React, Next.js, JavaScript, TypeScript, Tailwind CSS y GSAP. Cuido la accesibilidad y el diseño responsive. |
-| ⚙️ **Backend y datos** | PHP, Laravel, APIs REST y MySQL. Modelos relacionales y permisos de acceso. |
-| 🚢 **Pruebas y despliegue** | Git, Docker, CI/CD, Vercel y Cloudflare. Uso la IA como apoyo y valido el código con revisión y pruebas. |
+- **Applied AI:** WebLLM, Ollama, RapidOCR, ONNX Runtime, ComfyUI
+- **Frontend:** JavaScript, React, Next.js, HTML, CSS, Tailwind CSS, Electron
+- **Backend & data:** PHP, Laravel, Python, FastAPI, REST APIs, MySQL, PostgreSQL, SQLite
+- **Quality & delivery:** Git, GitHub Actions, Docker, PHPUnit, Vitest, Playwright, Vercel, Cloudflare
 
-<br />
+## Experience
 
-## 💼 Experiencia
+**Burguet Sistemas SL** · Web Developer Intern · Feb – May 2026
 
-> **Burguet Sistemas SL** · Desarrollo de aplicaciones web en prácticas  
-> <sub>feb. – may. 2026</sub>
->
-> Desarrollé en equipo una **aplicación de gestión de parking** en React y Electron, con módulos de cobros, caja y turnos. También añadí funcionalidades a una **intranet** en React, PHP y MySQL, diseñé tablas y resolví incidencias. Git y Bitbucket para coordinar el trabajo.
+Built, together with another developer, all modules of a desktop parking management app (React, Electron). Delivered features, designed database tables and resolved issues in the corporate intranet (React, PHP, MySQL).
 
-> **Ajuntament de Carlet** · Soporte informático en prácticas  
-> <sub>mar. – jun. 2024</sub>
->
-> Instalé y mantuve equipos, redes y cableado, y di soporte a usuarios.
+**Ajuntament de Carlet** · IT Technician Intern · Mar – Jun 2024
 
-<br />
+Installed and maintained computers, networks and cabling; provided user support.
 
-## 🎓 Formación e idiomas
+## Education & languages
 
-- 🎓 **Desarrollo de Aplicaciones Web (DAW)** · IES Serra Perenxisa · 2024–2026
-- 🖧 **Sistemas Microinformáticos y Redes (SMR)** · Enseñanzas Profesionales Sorolla · 2022–2024
-- ☁️ **AWS Academy Cloud Foundations** · 2025–2026
-- 🗣️ Español y valenciano nativos · Inglés B1 (EF SET)
+- **DAW** (Higher Vocational Diploma in Web Application Development), IES Serra Perenxisa, 2024–2026. Final project: [Distrito Gourmet](https://github.com/AVL05/distrito-gourmet).
+- **SMR** (Microcomputer Systems and Networks), Enseñanzas Profesionales Sorolla, 2022–2024.
+- **AWS Academy Cloud Foundations** course, 2025–2026.
+- Spanish and Valencian: native · English: B1 (EF SET)
 
-<br />
-
-## 📷 Cuando no programo, fotografío
-
-<a href="https://rawvives.aleviclop.dev/es/photo/21">
-  <img src="assets/oporto-de-noche.webp" alt="Un tranvía nocturno se acerca por una calle de Oporto mientras una persona espera junto a la vía." width="100%" />
-</a>
-
-<p align="center">
-  <sub><i>«Última parada: la noche»</i> · Oporto, 2024 · Más en <a href="https://rawvives.aleviclop.dev/es/archive"><b>raw.vives</b></a></sub>
-</p>
-
-<br />
-
-<div align="center">
-
-**¿Tienes un proyecto o una vacante en la que encaje?**  
-[Escríbeme](mailto:alexviclop@gmail.com) y lo hablamos ☕
-
-</div>
+[Hiring a junior developer? Let's talk.](mailto:alexviclop@gmail.com)
