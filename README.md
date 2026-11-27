@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-static.webp">
-  <img src="assets/hero.webp" width="1200" height="630" alt="Alex Vicente López · Junior Full-Stack Developer · Applied AI">
+  <img src="assets/hero.webp" width="1200" alt="Alex Vicente López · Junior Full-Stack Developer · Applied AI">
 </picture>
 
 [Portfolio](https://www.aleviclop.dev/en) · [Resume](https://www.aleviclop.dev/cv/CV_Alex_Vicente_Lopez_EN.pdf) · [LinkedIn](https://www.linkedin.com/in/aleviclop) · [Email](mailto:alexviclop@gmail.com)
